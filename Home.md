@@ -2,13 +2,13 @@ Welcome to the Database wiki!
 
 ## Deployment
 - Deployment Plan
-  - [Initial Setup](https://github.com/Capping-CPCA/Database/tree/master/docs/InitialSetup.md)
+  - [Initial Setup](https://github.com/Capping-CPCA/Database/tree/master/docs/deployment/InitialSetup.md)
 
 ## Users
-- PgAdmin Connection Guide
-- PHP Storm Connection Guide
+- [PgAdmin Connection Guide](https://github.com/Capping-CPCA/tree/master/docs/users/pgadmin/ConnectionGuide.md)
+- [PHP Storm Connection Guide](https://github.com/Capping-CPCA/tree/master/docs/users/phpstorm/PHPStormConnectionGuide.md)
 
 ## Contributing
-- [Contributing Tables](https://github.com/Capping-CPCA/Database/tree/master/docs/ContributingTables.md)
-- [Contributing Views](https://github.com/Capping-CPCA/Database/tree/master/docs/ContributingViews.md)
+- [Contributing Tables](https://github.com/Capping-CPCA/Database/tree/master/docs/contributing/ContributingTables.md)
+- [Contributing Views](https://github.com/Capping-CPCA/Database/tree/master/docs/contributing/ContributingViews.md)
 - [Contributing Stored Procedures](https://github.com/Capping-CPCA/Database/tree/master/docs/ContributingStoredProcedures.md)
