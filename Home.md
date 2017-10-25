@@ -5,8 +5,8 @@ Welcome to the Database wiki!
   - [Initial Setup](https://github.com/Capping-CPCA/Database/tree/master/docs/deployment/InitialSetup.md)
 
 ## Users
-- [PgAdmin Connection Guide](https://github.com/Capping-CPCA/tree/master/docs/users/pgadmin/PgAdminConnectionGuide.md)
-- [PHP Storm Connection Guide](https://github.com/Capping-CPCA/tree/master/docs/users/phpstorm/PHPStormConnectionGuide.md)
+- [PgAdmin Connection Guide](https://github.com/Capping-CPCA/Database/blob/master/doc/users/pgadmin/PgAdminConnectionGuide.md)
+- [PHP Storm Connection Guide](https://github.com/Capping-CPCA/Database/blob/master/doc/users/phpstorm/PHPStormConnectionGuide.md)
 
 ## Contributing
 - [Contributing Tables](https://github.com/Capping-CPCA/Database/tree/master/docs/contributing/ContributingTables.md)
