@@ -7,6 +7,7 @@ Welcome to the Database wiki!
 ## Users
 - [PgAdmin Connection Guide](https://github.com/Capping-CPCA/Database/blob/master/doc/users/pgadmin/PgAdminConnectionGuide.md)
 - [PHP Storm Connection Guide](https://github.com/Capping-CPCA/Database/blob/master/doc/users/phpstorm/PHPStormConnectionGuide.md)
+- [Using Stored Procedures](https://github.com/Capping-CPCA/Database/blob/master/doc/users/UsingStoredProcedures.md)
 
 ## Contributing
 - [Contributing Tables](https://github.com/Capping-CPCA/Database/tree/master/docs/contributing/ContributingTables.md)
