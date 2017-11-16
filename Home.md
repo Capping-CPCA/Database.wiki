@@ -14,4 +14,3 @@ Welcome to the Database wiki!
 - [Contributing Tables](https://github.com/Capping-CPCA/Database/tree/master/docs/contributing/ContributingTables.md)
 - [Contributing Views](https://github.com/Capping-CPCA/Database/tree/master/docs/contributing/ContributingViews.md)
 - [Contributing Stored Procedures](https://github.com/Capping-CPCA/Database/tree/master/docs/ContributingStoredProcedures.md)
-- [To Do]
